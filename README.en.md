@@ -7,7 +7,9 @@ A printed cover is one file: back cover, spine and front cover, with bleed aroun
 
 ## For authors
 
-Download `capa-certa.html` and double-click it. There is nothing to install, it works offline, and your cover never leaves your computer.
+**Use it now:** https://leandrocbs.github.io/capa-certa/
+
+To use it offline, download `capa-certa.html` and double-click it. Either way, your cover never leaves your device.
 
 1. Choose the printer and the book format.
 2. Enter the spine. UICLAP shows it after you upload the interior. For Amazon KDP, enter pages and paper.

@@ -7,7 +7,9 @@ A capa de um livro impresso é um arquivo só: contracapa, lombada e capa, com s
 
 ## Para autores
 
-Baixe o arquivo `capa-certa.html` e abra com dois cliques. Não precisa instalar nada nem ter internet, e a sua capa não sai do computador.
+**Use agora:** https://leandrocbs.github.io/capa-certa/
+
+Se preferir usar sem internet, baixe o arquivo `capa-certa.html` e abra com dois cliques. Nos dois casos, a sua capa não sai do seu aparelho.
 
 1. Escolha a gráfica e o formato do livro.
 2. Informe a lombada. Na UICLAP, o valor aparece depois que você envia o miolo. Na Amazon KDP, informe páginas e papel.

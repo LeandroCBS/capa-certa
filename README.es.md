@@ -7,7 +7,9 @@ La cubierta de un libro impreso es un solo archivo: contracubierta, lomo y cubie
 
 ## Para autores
 
-Descargue `capa-certa.html` y ábralo con doble clic. No hay que instalar nada ni tener internet, y su cubierta no sale de la computadora.
+**Úselo ahora:** https://leandrocbs.github.io/capa-certa/
+
+Si prefiere usarlo sin internet, descargue `capa-certa.html` y ábralo con doble clic. En ambos casos, su cubierta no sale de su dispositivo.
 
 1. Elija la imprenta y el formato del libro.
 2. Indique el lomo. En UICLAP, el valor aparece después de subir el interior. En Amazon KDP, indique páginas y papel.
