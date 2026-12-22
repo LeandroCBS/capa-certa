@@ -1,0 +1,13 @@
+{
+  "name": "capa-certa",
+  "version": "0.1.0",
+  "description": "Print book cover templates and preflight checks (spine, bleed, safe margins, ISBN area) in Portuguese, Spanish and English",
+  "type": "module",
+  "exports": { ".": "./src/core.js", "./messages": "./src/messages.js" },
+  "bin": { "capa-certa": "bin/capa-certa.js" },
+  "files": ["src", "bin", "docs", "capa-certa.html"],
+  "scripts": { "build": "node build.js", "test": "node build.js --check && node --test" },
+  "engines": { "node": ">=20" },
+  "keywords": ["book-cover", "self-publishing", "print-on-demand", "preflight", "spine", "bleed", "uiclap", "kdp", "capa-de-livro", "lombada"],
+  "license": "MIT"
+}
